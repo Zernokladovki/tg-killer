@@ -1,0 +1,6 @@
+aiohttp>=3.10
+telethon>=1.36
+requests>=2.32
+PySocks>=1.7.1
+python-socks[asyncio]>=2.5
+brotli>=1.1
