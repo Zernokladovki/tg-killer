@@ -105,3 +105,11 @@ py -3.12 -m venv .venv
 - `services.json` — список эндпоинтов `[{"url","method","tag","kind","form"|"json"}]`, заменяет встроенный каталог.
 - `proxy_cache.json` — `{"http": [[host, port, user, pass]], "socks": ["socks5://..."], "mt": [[host, port, secret]]}` (`--cache` задаёт путь).
 - `account.session` — Telethon-сессия для режимов `delete`, `2fa`, `auth`, `recover`. В публичную сборку сессии не входят.
+
+## Обновления
+
+- Добавили много багов, убрали работающие функции чтобы жизнь малиной не казалась.
+
+---
+
+made by сомалиец и deepseek v4.1
